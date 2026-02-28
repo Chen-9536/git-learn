@@ -93,3 +93,5 @@ git push -u origin main
 2、git config --global core.sshCommand "ssh -i /c/git_ssh_fix/.ssh/id_ed25519 -o UserKnownHostsFile=/c/git_ssh_fix/.ssh/known_hosts -o StrictHostKeyChecking=accept-new"
 
 3、GIT_SSH_COMMAND="ssh -i /c/git_ssh_fix/.ssh/id_ed25519 -o UserKnownHostsFile=/c/git_ssh_fix/.ssh/known_hosts -o StrictHostKeyChecking=accept-new" git push -u origin master
+
+### 变更再推送
