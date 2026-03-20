@@ -1,0 +1,41 @@
+#通用属性
+
+server:
+  port: 9002
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+
+# Knife4j 专属配置
+knife4j:
+  enable: true # 开启增强功能（必须为true才能访问 doc.html）
+  setting:
+    language: zh_cn # 界面语言设为中文
+    # 其他可选配置
+    # footer-custom-content: "Copyright © 2024 My Company"
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true # 开启驼峰命名和下划线命名
+#测试环境
+spring:
+  datasource:
+    config:
+      activate:
+        on-profile: test
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://192.168.138.145:3306/big_event
+    username: root
+    password: 123456
+    mvc:
+      pathmatch:
+        matching-strategy: ant_path_matcher
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: 123456
+      database: 9

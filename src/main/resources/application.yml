@@ -1,0 +1,8 @@
+
+spring:
+  profiles:
+    active: test
+    group:
+      "dev": devServer,devDB,devSelf
+      "test": test
+#      "test": testServer,testDB,testSelf
